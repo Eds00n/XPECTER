@@ -1,0 +1,146 @@
+:root{
+  --primary:#7f3fff;
+  --secondary:#b77bff;
+  --bg:#0b0614;
+  --surface:#140a22;
+  --border:#2e1455;
+  --text:#eaeaea;
+  --muted:#b8b8b8;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Inter',sans-serif;
+}
+
+/* ================= LOADING ================= */
+#loading{
+  position:fixed;
+  inset:0;
+  background:#05010a;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+  transition:opacity 1.2s ease, visibility 1.2s ease;
+}
+#loading.fade-out{
+  opacity:0;
+  visibility:hidden;
+}
+#loading img{
+  width:150px;
+  animation:logoPulse 2.5s ease-in-out infinite;
+}
+@keyframes logoPulse{
+  0%{transform:scale(1);opacity:.8}
+  50%{transform:scale(1.05);filter:drop-shadow(0 0 25px var(--primary))}
+  100%{transform:scale(1);opacity:.8}
+}
+
+/* ================= HERO ================= */
+header{
+  min-height:100vh;
+  padding:120px 10%;
+  background:
+    radial-gradient(circle at top,rgba(127,63,255,.25),transparent 60%),
+    linear-gradient(180deg,#1a082d,var(--bg));
+}
+header h1{
+  font-family:'Manrope',sans-serif;
+  font-size:3.4rem;
+  color:var(--secondary);
+}
+header p{
+  margin-top:30px;
+  max-width:680px;
+  font-size:1.25rem;
+  color:var(--muted);
+}
+
+/* BOTÃO */
+.btn{
+  display:inline-block;
+  margin-top:50px;
+  padding:18px 46px;
+  background:linear-gradient(90deg,var(--primary),var(--secondary));
+  color:#000;
+  border-radius:40px;
+  font-weight:700;
+  text-decoration:none;
+  transition:.4s;
+}
+.btn:hover{
+  transform:translateY(-5px) scale(1.05);
+  box-shadow:0 20px 45px rgba(127,63,255,.45);
+}
+
+/* ================= SEÇÕES ================= */
+section{padding:120px 10%}
+.section-title{
+  font-family:'Manrope',sans-serif;
+  font-size:2.6rem;
+  text-align:center;
+  margin-bottom:80px;
+  color:var(--secondary);
+}
+
+/* ================= CARDS ================= */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+}
+.card{
+  background:var(--surface);
+  padding:45px;
+  border-radius:22px;
+  border:1px solid var(--border);
+  transition:.45s;
+}
+.card:hover{
+  transform:translateY(-18px);
+  box-shadow:0 30px 70px rgba(127,63,255,.35);
+}
+.card h3{
+  font-family:'Manrope',sans-serif;
+  margin-bottom:15px;
+  color:var(--secondary);
+}
+.card p{color:var(--muted)}
+
+/* ================= GRÁFICO ================= */
+.graph-wrapper{
+  display:grid;
+  grid-template-columns:1fr 1.2fr;
+  gap:60px;
+  align-items:center;
+}
+.graph-box{
+  background:var(--surface);
+  padding:30px;
+  border-radius:22px;
+  border:1px solid var(--border);
+  transition:.4s;
+}
+.graph-box:hover{
+  transform:scale(1.04);
+  box-shadow:0 25px 60px rgba(127,63,255,.35);
+}
+.graph-text h3{
+  font-family:'Manrope',sans-serif;
+  font-size:1.8rem;
+  margin-bottom:20px;
+  color:var(--secondary);
+}
+.graph-text p{
+  color:var(--muted);
+  line-height:1.7;
+}
+
+@media(max-width:900px){
+  .graph-wrapper{grid-template-columns:1fr}
+}

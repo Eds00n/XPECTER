@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XPECTER GEEK | Inteligência Tributária</title>
+
+<!-- FONTES -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- CHART.JS -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- ================= LOADING ================= -->
+<div id="loading">
+  <img src="logo.png" alt="Logo">
+</div>
+
+<!-- ================= HERO ================= -->
+<header>
+  <h1>Empresas quebram por pagar imposto errado.</h1>
+  <p>Transformamos dados fiscais em decisões estratégicas de lucro.</p>
+  <a class="btn" href="#">Solicitar diagnóstico</a>
+</header>
+
+<!-- ================= SEÇÃO CARDS ================= -->
+<section>
+  <h2 class="section-title">O custo da falta de estratégia</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Carga elevada</h3>
+      <p>Tributos consomem grande parte do faturamento.</p>
+    </div>
+    <div class="card">
+      <h3>Complexidade</h3>
+      <p>Sistema fiscal exige tempo e recursos.</p>
+    </div>
+    <div class="card">
+      <h3>Pagamento indevido</h3>
+      <p>Empresas pagam mais do que deveriam.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GRÁFICO + TEXTO ================= -->
+<section>
+  <h2 class="section-title">Para onde vai o faturamento</h2>
+
+  <div class="graph-wrapper">
+    <div class="graph-box">
+      <canvas id="chart1" height="220"></canvas>
+    </div>
+
+    <div class="graph-text">
+      <h3>O problema não é faturar</h3>
+      <p>
+        Com planejamento tributário e BI, parte dos impostos pagos
+        pode ser legalmente convertida em lucro.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
